@@ -62,6 +62,7 @@ namespace UnityEngine.Purchasing
             m_FetchProductsService = fetchProductsService;
             m_TransactionLog = transactionLog;
         }
+
         public void SetNativeStore(INativeAppleStore apple)
         {
             base.SetNativeStore(apple);
@@ -84,6 +85,11 @@ namespace UnityEngine.Purchasing
         public INativeAppleStore? GetNativeStore()
         {
             return m_Native;
+        }
+
+        public IAppleFetchProductsService GetFetchProductsService()
+        {
+            return m_FetchProductsService;
         }
 
         public string? AppReceipt()
